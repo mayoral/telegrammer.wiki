@@ -35,7 +35,7 @@ reply_markup = Telegrammer::DataTypes::ReplyKeyboardMarkup.new(
 
 # This message will activate a custom keyboard...
 bot.send_message(
-  chat_id: 1460713,
+  chat_id: 123456789,
   text: "Select an option",
   reply_markup: reply_markup
 )
@@ -47,7 +47,7 @@ reply_markup = Telegrammer::DataTypes::ReplyKeyboardHide.new(
 
 # And this message will disable it
 bot.send_message(
-  chat_id: 1460713,
+  chat_id: 123456789,
   text: "Thanks",
   reply_markup: reply_markup
 )
