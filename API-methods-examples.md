@@ -120,3 +120,10 @@ bot.send_chat_action(chat_id: 123456789, action: "typing")
 # https://core.telegram.org/bots/api/#getuserprofilephotos
 bot.get_user_profile_photos(user_id: 123456789)
 ```
+
+## Getting files
+
+```ruby
+# https://core.telegram.org/bots/api/#getfile
+bot.get_file(file_id: 123456789)
+```
